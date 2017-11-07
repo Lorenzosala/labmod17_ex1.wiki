@@ -1,6 +1,7 @@
 **Modellazione 3d forbici**
 
 **1.creazione impugnatura**
+
 la prima operazione che ho svolto è stata quella dell'inserimento delle immagini di riferimento, nel mio caso una vista "dall'alto" ed una laterale. dopodichè sono partito dal comando tube per la creazione dell'impugnatura, spostando i vertici in modo tale da seguire la forma dell'immagine sottostante.
 
 ![](https://github.com/Lorenzosala/labmod17_ex1/blob/master/img/tutorial/1-creazione%20tube%20e%20spostamento%20vertici%20esterni.png)
